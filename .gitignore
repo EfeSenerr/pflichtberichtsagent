@@ -1,0 +1,31 @@
+# Third-party source material (not for publication)
+/data/
+
+# Local-only artifacts
+/demo-v1/
+/.legacy-app-git/
+/.azure-names.txt
+/docs/*.mp4
+
+# Dependencies & build output
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# Lockfile resolves against an internal npm feed on our machines
+package-lock.json
+
+# Runtime data & secrets
+app/.data/
+.env*
+!.env.example
+*.pem
+
+# Misc
+.DS_Store
+*.log
+*.tmp
+__pycache__/

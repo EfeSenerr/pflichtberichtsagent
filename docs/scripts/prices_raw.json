@@ -1,0 +1,1367 @@
+{
+  "q2": [
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Messaging Operations",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1M",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Messaging Operations",
+      "retailPrice": 0.4489,
+      "unitOfMeasure": "1M",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Messaging Operations",
+      "retailPrice": 0.7182,
+      "unitOfMeasure": "1M",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Messaging Operations",
+      "retailPrice": 0.1795,
+      "unitOfMeasure": "1M",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Brokered Connection",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Brokered Connection",
+      "retailPrice": 0.0269,
+      "unitOfMeasure": "1",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Brokered Connection",
+      "retailPrice": 0.0224,
+      "unitOfMeasure": "1",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Brokered Connection",
+      "retailPrice": 0.0135,
+      "unitOfMeasure": "1",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Service Bus",
+      "skuName": "Standard",
+      "meterName": "Standard Base Unit",
+      "retailPrice": 0.0121,
+      "unitOfMeasure": "1/Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    }
+  ],
+  "q0": [
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Standard S3",
+      "meterName": "Standard S3 Unit",
+      "retailPrice": 2.413,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Serverless Compute",
+      "meterName": "Serverless Compute Unit",
+      "retailPrice": 0.2291,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Agentic Retrieval Medium Reasoning",
+      "meterName": "Agentic Retrieval Medium Reasoning Tokens",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Serverless Storage",
+      "meterName": "Serverless Storage Data Stored",
+      "retailPrice": 0.2325,
+      "unitOfMeasure": "1 GB/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Free Agentic Retrieval Medium Reasoning",
+      "meterName": "Free Agentic Retrieval Medium Reasoning Tokens",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Semantic Ranker",
+      "meterName": "Semantic Ranker queries",
+      "retailPrice": 0.8977,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Standard S1 CC",
+      "meterName": "Standard S1 CC Unit",
+      "retailPrice": 0.3318,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Standard S3 CC",
+      "meterName": "Standard S3 CC Unit",
+      "retailPrice": 2.6543,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Standard S2 CC",
+      "meterName": "Standard S2 CC Unit",
+      "retailPrice": 1.3272,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Agentic Retrieval Minimum Reasoning",
+      "meterName": "Agentic Retrieval Minimum Reasoning Tokens",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Standard S1",
+      "meterName": "Standard S1 Unit",
+      "retailPrice": 0.3016,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Storage Optimized L2 CC",
+      "meterName": "Storage Optimized L2 CC Unit",
+      "retailPrice": 7.5809,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Custom Entity Skills",
+      "meterName": "Custom Entity Skills Text Records",
+      "retailPrice": 0.8977,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Custom Entity Skills",
+      "meterName": "Custom Entity Skills Text Records",
+      "retailPrice": 0.2244,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Custom Entity Skills",
+      "meterName": "Custom Entity Skills Text Records",
+      "retailPrice": 0.2693,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Custom Entity Skills",
+      "meterName": "Custom Entity Skills Text Records",
+      "retailPrice": 0.6733,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Free Agentic Retrieval Low Reasoning",
+      "meterName": "Free Agentic Retrieval Low Reasoning Tokens",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Agentic Retrieval Low Reasoning",
+      "meterName": "Agentic Retrieval Low Reasoning Tokens",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Storage Optimized L1 CC",
+      "meterName": "Storage Optimized L1 CC Unit",
+      "retailPrice": 3.7909,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Basic",
+      "meterName": "Basic Unit",
+      "retailPrice": 0.0907,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Free",
+      "meterName": "Free queries",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Document Cracking",
+      "meterName": "Document Cracking Image Extraction",
+      "retailPrice": 0.8977,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Document Cracking",
+      "meterName": "Document Cracking Image Extraction",
+      "retailPrice": 0.7182,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Document Cracking",
+      "meterName": "Document Cracking Image Extraction",
+      "retailPrice": 0.5835,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Free Agentic Retrieval Minimum Reasoning",
+      "meterName": "Free Agentic Retrieval Minimum Reasoning Tokens",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Basic CC",
+      "meterName": "Basic CC Unit",
+      "retailPrice": 0.0997,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Free",
+      "meterName": "Free Unit",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Storage Optimized L2",
+      "meterName": "Storage Optimized L2 Unit",
+      "retailPrice": 6.8917,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Storage Optimized L1",
+      "meterName": "Storage Optimized L1 Unit",
+      "retailPrice": 3.4463,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure AI Search",
+      "skuName": "Standard S2",
+      "meterName": "Standard S2 Unit",
+      "retailPrice": 1.2065,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    }
+  ],
+  "q5": [
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Batch Custom Extraction Pages",
+      "retailPrice": 26.9312,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Connected 2000K",
+      "meterName": "Commitment Tier Read Connected 2000K Unit",
+      "retailPrice": 969.5229,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Azure 1000K",
+      "meterName": "Commitment Tier Pre-Built Azure 1000K Unit",
+      "retailPrice": 6732.7977,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Training",
+      "retailPrice": 2.6931,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 pages for doc classifier",
+      "retailPrice": 2.6931,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Connected 100K",
+      "meterName": "Commitment Tier Custom Connected 100K Unit",
+      "retailPrice": 1831.321,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Query Pages",
+      "retailPrice": 179.5413,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Pre-Built Disconnected 1000K",
+      "meterName": "Commitment Tier Pre-Built Disconnected 1000K Unit",
+      "retailPrice": 64634.8579,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Custom Pages",
+      "retailPrice": 26.9312,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Azure 500K",
+      "meterName": "Commitment Tier Read Azure 500K Unit",
+      "retailPrice": 336.6399,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Azure 8000K",
+      "meterName": "Commitment Tier Read Azure 8000K CT Overage Transactions",
+      "retailPrice": 0.4758,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Connected 1000K",
+      "meterName": "Commitment Tier Custom Connected 1000K CT Overage Transactions",
+      "retailPrice": 13.7349,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Azure 8000K",
+      "meterName": "Commitment Tier Read Azure 8000K Unit",
+      "retailPrice": 3770.3667,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Connected 2000K",
+      "meterName": "Commitment Tier Read Connected 2000K CT Overage Transactions",
+      "retailPrice": 0.4848,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Azure 20K",
+      "meterName": "Commitment Tier Custom Azure 20K CT Overage Transactions",
+      "retailPrice": 24.2381,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Connected 500K",
+      "meterName": "Commitment Tier Pre-Built Connected 500K Unit",
+      "retailPrice": 2872.6604,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Connected 8000K",
+      "meterName": "Commitment Tier Read Connected 8000K CT Overage Transactions",
+      "retailPrice": 0.4219,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Azure 1000K",
+      "meterName": "Commitment Tier Custom Azure 1000K Unit",
+      "retailPrice": 16158.7145,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Azure 500K",
+      "meterName": "Commitment Tier Pre-Built Azure 500K CT Overage Transactions",
+      "retailPrice": 7.1817,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Azure 100K",
+      "meterName": "Commitment Tier Custom Azure 100K CT Overage Transactions",
+      "retailPrice": 21.545,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Pre-built Pages",
+      "retailPrice": 8.9771,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Batch Pre-built Pages",
+      "retailPrice": 8.9771,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Azure 100K",
+      "meterName": "Commitment Tier Pre-Built Azure 100K Unit",
+      "retailPrice": 807.9357,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Connected 100K",
+      "meterName": "Commitment Tier Pre-Built Connected 100K CT Overage Transactions",
+      "retailPrice": 6.4635,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Read Disconnected 16000K",
+      "meterName": "Commitment Tier Read Disconnected 16000K Unit",
+      "retailPrice": 69805.6466,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Connected 20K",
+      "meterName": "Commitment Tier Custom Connected 20K CT Overage Transactions",
+      "retailPrice": 20.6024,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Connected 1000K",
+      "meterName": "Commitment Tier Pre-Built Connected 1000K CT Overage Transactions",
+      "retailPrice": 5.3862,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Azure 1000K",
+      "meterName": "Commitment Tier Custom Azure 1000K CT Overage Transactions",
+      "retailPrice": 16.1587,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Azure 16000K",
+      "meterName": "Commitment Tier Read Azure 16000K Unit",
+      "retailPrice": 6463.4858,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Azure 500K",
+      "meterName": "Commitment Tier Custom Azure 500K Unit",
+      "retailPrice": 9425.9168,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Batch Add-On Pages",
+      "retailPrice": 5.3862,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Connected 100K",
+      "meterName": "Commitment Tier Custom Connected 100K CT Overage Transactions",
+      "retailPrice": 18.3132,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Azure 20K",
+      "meterName": "Commitment Tier Pre-Built Azure 20K CT Overage Transactions",
+      "retailPrice": 8.5282,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Azure 100K",
+      "meterName": "Commitment Tier Pre-Built Azure 100K CT Overage Transactions",
+      "retailPrice": 8.0794,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Azure 2000K",
+      "meterName": "Commitment Tier Read Azure 2000K Unit",
+      "retailPrice": 1077.2476,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Read Disconnected 2000K",
+      "meterName": "Commitment Tier Read Disconnected 2000K Unit",
+      "retailPrice": 11634.2744,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Azure 100K",
+      "meterName": "Commitment Tier Custom Azure 100K Unit",
+      "retailPrice": 2154.4953,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Connected 20K",
+      "meterName": "Commitment Tier Custom Connected 20K Unit",
+      "retailPrice": 412.0472,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Batch Layout Pages",
+      "retailPrice": 8.9771,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Azure 500K",
+      "meterName": "Commitment Tier Custom Azure 500K CT Overage Transactions",
+      "retailPrice": 18.8518,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Azure 1000K",
+      "meterName": "Commitment Tier Pre-Built Azure 1000K CT Overage Transactions",
+      "retailPrice": 6.7328,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Connected 100K",
+      "meterName": "Commitment Tier Pre-Built Connected 100K Unit",
+      "retailPrice": 646.3486,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Connected 1000K",
+      "meterName": "Commitment Tier Custom Connected 1000K Unit",
+      "retailPrice": 13734.9073,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Batch Read Pages",
+      "retailPrice": 1.3466,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Batch Read Pages",
+      "retailPrice": 0.5386,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Connected 16000K",
+      "meterName": "Commitment Tier Read Connected 16000K Unit",
+      "retailPrice": 5817.1372,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Azure 16000K",
+      "meterName": "Commitment Tier Read Azure 16000K CT Overage Transactions",
+      "retailPrice": 0.404,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 pages for query fields",
+      "retailPrice": 8.9771,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Custom Disconnected 500K",
+      "meterName": "Commitment Tier Custom Disconnected 500K Unit",
+      "retailPrice": 96144.3512,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Connected 8000K",
+      "meterName": "Commitment Tier Read Connected 8000K Unit",
+      "retailPrice": 3393.33,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Connected 500K",
+      "meterName": "Commitment Tier Read Connected 500K Unit",
+      "retailPrice": 303.4247,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Connected 1000K",
+      "meterName": "Commitment Tier Pre-Built Connected 1000K Unit",
+      "retailPrice": 5386.2382,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Connected 500K",
+      "meterName": "Commitment Tier Custom Connected 500K CT Overage Transactions",
+      "retailPrice": 16.0241,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Connected 500K",
+      "meterName": "Commitment Tier Custom Connected 500K Unit",
+      "retailPrice": 8012.0293,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Azure 2000K",
+      "meterName": "Commitment Tier Read Azure 2000K CT Overage Transactions",
+      "retailPrice": 0.5386,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Batch Document Classifier Pages",
+      "retailPrice": 2.6931,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Read Pages",
+      "retailPrice": 1.3466,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Read Pages",
+      "retailPrice": 0.5386,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Custom Disconnected 1000K",
+      "meterName": "Commitment Tier Custom Disconnected 1000K Unit",
+      "retailPrice": 164818.8877,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Add-on for Pages",
+      "retailPrice": 5.3862,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Custom Generative Pages",
+      "retailPrice": 26.9312,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Azure 500K",
+      "meterName": "Commitment Tier Read Azure 500K CT Overage Transactions",
+      "retailPrice": 0.6733,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Read Disconnected 8000K",
+      "meterName": "Commitment Tier Read Disconnected 8000K Unit",
+      "retailPrice": 40719.9605,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Free",
+      "meterName": "Free Transactions",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Custom Disconnected 100K",
+      "meterName": "Commitment Tier Custom Disconnected 100K Unit",
+      "retailPrice": 21975.8517,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Connected 20K",
+      "meterName": "Commitment Tier Pre-Built Connected 20K CT Overage Transactions",
+      "retailPrice": 6.8226,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Connected 20K",
+      "meterName": "Commitment Tier Pre-Built Connected 20K Unit",
+      "retailPrice": 136.4514,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Connected 500K",
+      "meterName": "Commitment Tier Read Connected 500K CT Overage Transactions",
+      "retailPrice": 0.6104,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Pre-Built Disconnected 100K",
+      "meterName": "Commitment Tier Pre-Built Disconnected 100K Unit",
+      "retailPrice": 7756.183,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Connected 500K",
+      "meterName": "Commitment Tier Pre-Built Connected 500K CT Overage Transactions",
+      "retailPrice": 5.7453,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Custom Azure 20K",
+      "meterName": "Commitment Tier Custom Azure 20K Unit",
+      "retailPrice": 484.7614,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Azure 20K",
+      "meterName": "Commitment Tier Pre-Built Azure 20K Unit",
+      "retailPrice": 170.5642,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Read Connected 16000K",
+      "meterName": "Commitment Tier Read Connected 16000K CT Overage Transactions",
+      "retailPrice": 0.3681,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "S0",
+      "meterName": "S0 Batch Pages for Query Fields",
+      "retailPrice": 8.9771,
+      "unitOfMeasure": "1K",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence",
+      "skuName": "Commitment Tier Pre-Built Azure 500K",
+      "meterName": "Commitment Tier Pre-Built Azure 500K Unit",
+      "retailPrice": 3590.8254,
+      "unitOfMeasure": "1/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Document Intelligence - Disconnected",
+      "skuName": "Commitment Tier Pre-Built Disconnected 500K",
+      "meterName": "Commitment Tier Pre-Built Disconnected 500K Unit",
+      "retailPrice": 34471.9242,
+      "unitOfMeasure": "1/Year",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    }
+  ],
+  "q8": null,
+  "q1": null,
+  "q4": [
+    {
+      "productName": "Functions",
+      "skuName": "Standard",
+      "meterName": "Standard Total Executions",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "10",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Functions",
+      "skuName": "Standard",
+      "meterName": "Standard Total Executions",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "10",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Premium Functions",
+      "skuName": "Premium",
+      "meterName": "Premium vCPU Duration",
+      "retailPrice": 0.1517,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Flex Consumption",
+      "skuName": "Always Ready",
+      "meterName": "Always Ready Execution Time",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GB Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Flex Consumption",
+      "skuName": "On Demand",
+      "meterName": "On Demand Total Executions",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "10",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Flex Consumption",
+      "skuName": "On Demand",
+      "meterName": "On Demand Total Executions",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "10",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Flex Consumption",
+      "skuName": "Always Ready",
+      "meterName": "Always Ready Total Executions",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "10",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Premium Functions",
+      "skuName": "Premium",
+      "meterName": "Premium Memory Duration",
+      "retailPrice": 0.0109,
+      "unitOfMeasure": "1 GiB Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Flex Consumption",
+      "skuName": "On Demand",
+      "meterName": "On Demand Execution Time",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GB Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Flex Consumption",
+      "skuName": "On Demand",
+      "meterName": "On Demand Execution Time",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GB Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Flex Consumption",
+      "skuName": "Always Ready",
+      "meterName": "Always Ready Baseline",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GB Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Functions",
+      "skuName": "Standard",
+      "meterName": "Standard Execution Time",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GB Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Functions",
+      "skuName": "Standard",
+      "meterName": "Standard Execution Time",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GB Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    }
+  ],
+  "q3": [
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Standard",
+      "meterName": "Standard Memory Active Usage",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GiB Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Standard",
+      "meterName": "Standard vCPU Idle Usage",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Dynamic Sessions",
+      "meterName": "Dynamic Sessions",
+      "retailPrice": 0.0269,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Standard",
+      "meterName": "Standard NC A100 v4 GPU Usage",
+      "retailPrice": 0.0006,
+      "unitOfMeasure": "1 Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Environment",
+      "meterName": "Environment Private Endpoint",
+      "retailPrice": 0.0898,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Dedicated",
+      "meterName": "Dedicated Memory Usage",
+      "retailPrice": 0.0045,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Standard",
+      "meterName": "Standard vCPU Active Usage",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Dedicated",
+      "meterName": "Dedicated GPU Usage",
+      "retailPrice": 5.1437,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Standard",
+      "meterName": "Standard Memory Idle Usage",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GiB Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Dedicated",
+      "meterName": "Dedicated vCPU Usage",
+      "retailPrice": 0.0512,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Environment",
+      "meterName": "Environment Planned Maintenance Hour",
+      "retailPrice": 0.0898,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Standard",
+      "meterName": "Standard Requests",
+      "retailPrice": 0.3591,
+      "unitOfMeasure": "1M",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Standard",
+      "meterName": "Standard NC T4 v3 GPU Usage",
+      "retailPrice": 0.0001,
+      "unitOfMeasure": "1 Second",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Environment",
+      "meterName": "Environment Management Hour",
+      "retailPrice": 0.0898,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Hybrid",
+      "meterName": "Hybrid vCPU Usage",
+      "retailPrice": 0.2101,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Azure Container Apps",
+      "skuName": "Dedicated",
+      "meterName": "Dedicated Plan Management",
+      "retailPrice": 0.0898,
+      "unitOfMeasure": "1 Hour",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    }
+  ],
+  "q6": [
+    {
+      "productName": "Log Analytics",
+      "skuName": "Free",
+      "meterName": "Free Data Analyzed",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GB",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Log Analytics",
+      "skuName": "Standard",
+      "meterName": "Standard Data Analyzed",
+      "retailPrice": 2.0647,
+      "unitOfMeasure": "1 GB",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Log Analytics",
+      "skuName": "Premium",
+      "meterName": "Premium Data Analyzed",
+      "retailPrice": 3.142,
+      "unitOfMeasure": "1 GB",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Log Analytics",
+      "skuName": "Analytics Logs",
+      "meterName": "Analytics Logs Data Ingestion",
+      "retailPrice": 0.0,
+      "unitOfMeasure": "1 GB",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Log Analytics",
+      "skuName": "Analytics Logs",
+      "meterName": "Analytics Logs Data Ingestion",
+      "retailPrice": 2.6841,
+      "unitOfMeasure": "1 GB",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    },
+    {
+      "productName": "Log Analytics",
+      "skuName": "Analytics Logs",
+      "meterName": "Analytics Logs Data Retention",
+      "retailPrice": 0.1167,
+      "unitOfMeasure": "1 GB/Month",
+      "type": "Consumption",
+      "armRegionName": "swedencentral"
+    }
+  ],
+  "q7": null
+}

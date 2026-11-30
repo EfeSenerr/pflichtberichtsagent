@@ -1,0 +1,36 @@
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','fontSize':'14px','actorBkg':'#ffffff','actorBorder':'#555','noteBkgColor':'#fff8dc'}}}%%
+sequenceDiagram
+  autonumber
+  box rgb(253,236,238) Unternehmen
+    actor M as Maria Steiner<br/>Alpenholz Möbel GmbH
+    participant App as Unternehmens-App
+  end
+  box rgb(239,234,253) Azure AI Foundry
+    participant AG as Pflichtberichtsagent<br/>(gpt-6-luna / gpt-6.1-sol)
+  end
+  box rgb(230,237,245) Staat
+    participant KAT as Pflichtenkatalog<br/>(AI Search)
+    participant REG as Register<br/>(Firmenbuch, WiEReG)
+    participant WF as Prüf-Workflow
+    participant PA as Prüfagent<br/>(gpt-6.1-sol)
+    actor B as Mag. Lukas Berger<br/>BMF
+  end
+
+  M->>App: „Was müssen wir dem Staat melden?“
+  App->>REG: Unternehmensprofil laden (once-only)
+  App->>AG: Frage + Profil
+  AG->>KAT: Pflichten suchen (RAG)
+  AG-->>App: Anwendbare Pflichten + Rechtsgrundlage (RIS)
+  M->>App: „Bitte WiEReG-Meldung vorbereiten“ + Gesellschaftsvertrag.pdf
+  App->>AG: PDF-Extraktion + Registerdaten
+  AG-->>App: Vorbefülltes Formular, nur fehlende Felder offen
+  M->>App: Ergänzen, Validierung OK → „An Behörde senden“
+  App->>WF: Einreichung (Service Bus)
+  WF->>PA: Fall prüfen
+  PA->>REG: Abgleich Firmenbuch / Register / Sanktionen-PEP
+  PA-->>WF: Risikoscore + Befunde (Empfehlung)
+  WF->>B: Fall in Queue
+  Note over B: Mensch entscheidet (AI Act)<br/>KI empfiehlt nur
+  B->>WF: Freigabe / Rückfrage / Ablehnung
+  WF-->>App: Status an Unternehmen
+  App-->>M: „Eingegangen – freigegeben“

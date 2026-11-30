@@ -1,0 +1,48 @@
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','fontSize':'14px','lineColor':'#555'}}}%%
+flowchart LR
+  sb[["Service Bus<br/>Einreichungen"]]:::azure
+
+  subgraph SOV["Behördenseite · Betrieb im BRZ / souveräne Cloud"]
+    direction LR
+    subgraph WF["Prüf-Workflow"]
+      orch["Durable Functions /<br/>Logic Apps<br/>Fall-Orchestrierung"]:::state
+      review["Prüfagent<br/>gpt-6.1-sol<br/>(tauschbar: BRZ LLM as a Service)"]:::ai
+      checks["Prüfungen<br/>Firmenbuch · WiEReG-Register ·<br/>Sanktionen/PEP · Vollständigkeit ·<br/>Rechtsgrundlage"]:::state
+    end
+    subgraph HITL["Human-in-the-loop (AI Act)"]
+      queue["Sachbearbeitungs-Queue<br/>Risikoscore + Befunde"]:::state
+      officer(["👤 Sachbearbeiter:in<br/>Freigabe · Rückfrage · Ablehnung"]):::state
+    end
+    subgraph CAT["Pflichtenkatalog-Pflege"]
+      ris["RIS OGD API ·<br/>EUR-Lex"]:::state
+      extract["Extraktionsagent<br/>gpt-6.1-sol"]:::ai
+      lawyers(["👤 Ministeriums-Jurist:innen<br/>Review & Freigabe"]):::state
+      search[("Azure AI Search<br/>Katalog-Index")]:::azure
+    end
+    subgraph DASH["Deregulierungs-Dashboard"]
+      dash["Belastung € je Pflicht ·<br/>Doppelabfragen · Trends"]:::state
+      fabric[("Cosmos DB Fälle →<br/>Analytics / Power BI")]:::azure
+    end
+  end
+
+  apim["API Management"]:::azure
+  reg["Register & Behörden-APIs<br/>(USP · dadeX)"]:::state
+  status["Status an Unternehmen"]:::company
+  sts(["Staatssekretariat<br/>Deregulierung"]):::state
+
+  sb --> orch --> review
+  review --> checks --> apim --> reg
+  review --> queue --> officer
+  officer -- Entscheidung --> orch --> status
+  ris --> extract --> lawyers --> search
+  orch --> fabric --> dash --> sts
+
+  classDef company fill:#fdecee,stroke:#c8102e,stroke-width:2px,color:#1a1a1a;
+  classDef state fill:#e6edf5,stroke:#1f3a5f,stroke-width:2px,color:#1a1a1a;
+  classDef ai fill:#efeafd,stroke:#6d4ad9,stroke-width:2px,color:#1a1a1a;
+  classDef azure fill:#ffffff,stroke:#8a8a8a,stroke-width:1px,color:#1a1a1a;
+  style SOV fill:#f4f7fb,stroke:#1f3a5f,stroke-width:2px
+  style WF fill:#ffffff,stroke:#1f3a5f
+  style HITL fill:#ffffff,stroke:#1f3a5f
+  style CAT fill:#ffffff,stroke:#1f3a5f
+  style DASH fill:#ffffff,stroke:#1f3a5f

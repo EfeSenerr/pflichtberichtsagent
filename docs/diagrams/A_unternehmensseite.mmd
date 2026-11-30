@@ -1,0 +1,64 @@
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','fontSize':'14px','lineColor':'#555'}}}%%
+flowchart LR
+  user(["👤 Unternehmen<br/>Geschäftsführung / Buchhaltung"]):::company
+
+  subgraph ID["Identität"]
+    idaut["ID Austria / USP<br/>(föderiert)"]:::state
+    entra["Microsoft Entra ID<br/>External ID"]:::azure
+  end
+
+  subgraph APP["Unternehmens-App · Azure Container Apps"]
+    ui["Next.js Web-App<br/>Chat · Pflichtenliste · Formular"]:::company
+    api["API / Orchestrierung<br/>(BFF)"]:::company
+  end
+
+  subgraph AI["Azure AI Foundry · Sweden Central · Data Zone EU"]
+    agent["Foundry Agent Service<br/>Pflichtberichtsagent"]:::ai
+    luna["gpt-6-luna<br/>Chat · Prefill"]:::ai
+    sol["gpt-6.1-sol<br/>Anwendbarkeit · Validierung"]:::ai
+    safety["Content Safety"]:::ai
+    docint["Document Intelligence /<br/>Content Understanding<br/>(Gesellschaftsvertrag-PDF)"]:::ai
+  end
+
+  subgraph DATA["Daten"]
+    search[("Azure AI Search<br/>Pflichtenkatalog + RIS/EUR-Lex RAG")]:::azure
+    cosmos[("Cosmos DB<br/>Profile · Entwürfe")]:::azure
+    blob[("Blob Storage<br/>Uploads")]:::azure
+  end
+
+  subgraph GW["Integration · Once-only"]
+    apim["API Management"]:::azure
+    reg["Register: Firmenbuch · WiEReG ·<br/>Finanzamt · ÖGK (dadeX)"]:::state
+    sb[["Service Bus<br/>Einreichungen → Behörde"]]:::azure
+  end
+
+  subgraph OPS["Sicherheit & Betrieb"]
+    kv["Key Vault"]:::azure
+    mon["Monitor / App Insights"]:::azure
+    pur["Purview · Defender"]:::azure
+  end
+
+  user --> ui
+  ui -. Login .-> entra
+  entra -. Federation .-> idaut
+  ui --> api --> agent
+  agent --> luna
+  agent --> sol
+  agent --> safety
+  agent -- Retrieval --> search
+  api --> docint
+  api --> blob
+  api --> cosmos
+  api --> apim --> reg
+  api -- "An Behörde senden" --> sb
+
+  classDef company fill:#fdecee,stroke:#c8102e,stroke-width:2px,color:#1a1a1a;
+  classDef state fill:#e6edf5,stroke:#1f3a5f,stroke-width:2px,color:#1a1a1a;
+  classDef ai fill:#efeafd,stroke:#6d4ad9,stroke-width:2px,color:#1a1a1a;
+  classDef azure fill:#ffffff,stroke:#8a8a8a,stroke-width:1px,color:#1a1a1a;
+  style APP fill:#fff7f8,stroke:#c8102e
+  style AI fill:#f8f5ff,stroke:#6d4ad9
+  style ID fill:#f7f9fc,stroke:#1f3a5f
+  style GW fill:#f7f9fc,stroke:#1f3a5f
+  style DATA fill:#fafafa,stroke:#999
+  style OPS fill:#fafafa,stroke:#999
